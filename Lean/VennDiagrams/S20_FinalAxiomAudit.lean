@@ -1,7 +1,16 @@
 import VennDiagrams.S06_PaperSignatures
+import VennDiagrams.S07_ReducedStableClosure
+import VennDiagrams.S08_WeakChainCore
+import VennDiagrams.S09_WeakRelations
+import VennDiagrams.S10_EFAncillary
+import VennDiagrams.S11_EFLaminal
+import VennDiagrams.S12_EFWitness
+import VennDiagrams.S13_A3Repair
+import VennDiagrams.S14_FairSelectorReach
+import VennDiagrams.S19_EvidenceAtlas
 
 /-!
-# S07 — Terminal axiom audit
+# S20 — Historical promoted-declaration axiom audit; superseded by S29
 
 The verifier parses these complete dependency reports and permits only
 Lean/Mathlib's standard `propext`, `Classical.choice`, and `Quot.sound`.
@@ -107,3 +116,55 @@ Lean/Mathlib's standard `propext`, `Classical.choice`, and `Quot.sound`.
 #print axioms VennDiagrams.Certification.PaperSignature.evans2013_corollary10_packed
 #print axioms VennDiagrams.Certification.PaperSignature.evans2013_four_step_chain_packed
 #print axioms VennDiagrams.Certification.PaperSignature.evans2013_full_certificate_packed
+#print axioms VennDiagrams.packedFiniteReducedStableConditionalityRelation_transitive
+#print axioms VennDiagrams.packedFiniteReducedStableConditionalityRelation_isEquivalence
+#print axioms VennDiagrams.packedFiniteReducedStableConditionalityRelation_le_likelihoodRelation
+#print axioms VennDiagrams.packedFiniteJointClosure_with_reducedStable_eq_likelihoodRelation
+#print axioms VennDiagrams.preservingClass_likelihood_eq_conditionality_inter_reducedStable
+#print axioms VennDiagrams.WeakChain.eqvGen_sameChain_eq
+#print axioms VennDiagrams.WeakChain.eqvGen_sameChain_eq_eqvGen_weakCond
+#print axioms VennDiagrams.WeakChain.not_a3a_treeUp
+#print axioms VennDiagrams.WeakChain.not_a3aHW_treeUp
+#print axioms VennDiagrams.WeakChain.eq33_false
+#print axioms VennDiagrams.WeakRelations.SWrel_isEquivalence
+#print axioms VennDiagrams.WeakRelations.closure_SW_CW_eq_L
+#print axioms VennDiagrams.WeakRelations.preservingClass_L_eq_SW_inter_CW
+#print axioms VennDiagrams.WeakRelations.CWrel_strict
+#print axioms VennDiagrams.WeakRelations.closure_CW_ssubset_L
+#print axioms VennDiagrams.WeakRelations.SW_union_closureCW_ssubset_L
+#print axioms VennDiagrams.WeakRelations.SWrel_iff_finiteMinimalSufficient
+#print axioms VennDiagrams.EF.strongAncillary_iff_stableAncillary
+#print axioms VennDiagrams.EF.stableAncillary_iff_minimalAncillary
+#print axioms VennDiagrams.EF.laminalCell_minimalAncillary
+#print axioms VennDiagrams.EF.exists_maximal_minimalAncillary
+#print axioms VennDiagrams.EF.ancillary_strictly_weaker_than_stable
+#print axioms VennDiagrams.EF.cellModel_identity_minimalSufficient
+#print axioms VennDiagrams.EF.inducedModel_identity_minimalSufficient
+#print axioms VennDiagrams.EF.cellBase_identity_minimalSufficient
+#print axioms VennDiagrams.EF.cellRelabel
+#print axioms VennDiagrams.EF.cellBase_sufficiency_of_reducedStable_witness
+#print axioms VennDiagrams.EF.evans_frangakis_proposition5
+#print axioms VennDiagrams.EF.EvMS
+#print axioms VennDiagrams.EF.EvSC
+#print axioms VennDiagrams.EF.evSC_eq_evMS_comp_evSC
+#print axioms VennDiagrams.EF.evSC_eq_evSC_comp_evMS
+#print axioms VennDiagrams.A3Repair.lemma34
+#print axioms VennDiagrams.A3Repair.a3a_iff_transitive
+#print axioms VennDiagrams.A3Repair.a3a_of_functional_injective
+#print axioms VennDiagrams.A3Repair.a3b_not_imp_a3a
+#print axioms VennDiagrams.FairMixture.midClosure_iff
+#print axioms VennDiagrams.FairMixture.fairHull_coinLik_iff
+#print axioms VennDiagrams.FairMixture.one_third_not_midClosure
+#print axioms VennDiagrams.FairMixture.fairHullD_coinLik_complete
+#print axioms VennDiagrams.FairMixture.fairHullD_coinLik_iff
+#print axioms VennDiagrams.FairMixture.coin_third_not_fairHullD
+#print axioms VennDiagrams.FairMixture.coin_third_is_selectorMix
+#print axioms VennDiagrams.packed_evidence_atlas
+#print axioms VennDiagrams.WeakChain.eqvGen_HW_eq_eqvGen_sameChain
+#print axioms VennDiagrams.WeakRelations.weak_evidence_atlas
+#print axioms VennDiagrams.WeakRelations.weak_preservingClass_strict_atlas
+#print axioms VennDiagrams.reducedStable_lt_likelihood
+#print axioms VennDiagrams.StrictnessSCLift.packedFiniteSufficiencyRelation_lt_reducedStable
+#print axioms VennDiagrams.StrictnessSCLift.strictness_witness_lift
+#print axioms VennDiagrams.packed_strict_atlas_two_parameters
+#print axioms VennDiagrams.packed_strict_atlas_nontrivial_parameters

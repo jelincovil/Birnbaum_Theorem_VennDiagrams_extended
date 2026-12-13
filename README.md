@@ -1,10 +1,10 @@
 # Birnbaum's principles in Venn diagrams
 
-We present Lean 4 proofs and verification tools for the paper *Birnbaum’s principles in Venn diagrams: Extended version with Lean verification*. 
+We present Lean 4 proofs and verification tools for the paper *Birnbaum’s principles in Venn diagrams: Extended version with Lean verification*.
 
 The conditionality principle is equivalent to the likelihood principle for the finite models and the statistical procedures defined in the paper. Every procedure that preserves the likelihood principle also preserves sufficiency, but some procedures that preserve the sufficiency principle do not preserve likelihood, and hence conditionality, when the parameter space has more than one parameter value and the codomain is non-empty. The likelihood-ratio $p$-value illustrates this strict inclusion.
 
-The Lean development also certifies some results derived in Evans (2013). 
+The Lean development also certifies some results derived in Evans (2013).
 
 ## Verification
 
@@ -19,6 +19,12 @@ sha256sum -c REPLICATION_MANIFEST.sha256
 
 See [verification instructions](VERIFICATION.md) and
 [manuscript coverage](PAPER_COVERAGE.md).
+
+The integrated thesis/Evans–Frangakis atlas, the S21–S29 campaign on ancillary
+structure, independent products, canonical spectral tables and decision risk, and
+its remaining open questions are documented in
+[Informe de integración](results/INFORME_INTEGRACION.md). The execution certificate
+is [Verificación final](results/VERIFICACION_FINAL.md).
 
 Code and documentation: [Apache 2.0](LICENSE).
 

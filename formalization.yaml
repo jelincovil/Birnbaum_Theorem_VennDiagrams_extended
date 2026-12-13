@@ -29,13 +29,12 @@ sources:
   - Alexandre Galvão Patriota
   type: paper
   relationship: formalizes
-  id: >-
-    Lincovil Curivil, J. E., and Patriota, A. G. (2026). Birnbaum's principles in Venn diagrams:
-    Extended version with Lean verification.
+  id: https://arxiv.org/abs/2609.26776v1
   location: Theorem 3.1; Corollary 3.1 and Corollary 3.2; Example 3.7; Appendix A.
   note: >-
-    The correspondence with the manuscript was checked by the authors. The paper will be uploaded 
-    to ArXiv after the Palomar certification
+    Preprint publicly available as arXiv:2609.26776v1 [math.ST], submitted on 22 September 2026
+    after the initial Palomar certification. The correspondence with the manuscript was checked by
+    the authors.
 - title: What does the proof of Birnbaum’s theorem prove?
   authors:
   - Evans, M.

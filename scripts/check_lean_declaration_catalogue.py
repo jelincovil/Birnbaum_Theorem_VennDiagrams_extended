@@ -9,7 +9,7 @@ import subprocess
 import tempfile
 from pathlib import Path
 
-from check_axiom_whitelist import ALLOWED_AXIOMS, parse_reports
+from check_axiom_whitelist import ALLOWED_AXIOMS, parse_reports, strip_comments
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -41,15 +41,21 @@ def authored_declarations(path: Path) -> list[dict[str, str]]:
     counters = {"D": 0, "R": 0}
     module_id = path.name[:3]
     module = f"VennDiagrams.{path.stem}"
+    source = path.read_text(encoding="utf-8")
+    # Comments can contain the word `theorem` at the start of a line.  Parse
+    # declaration syntax from the stripped source while retaining each raw
+    # source header and its original one-based line number in the catalogue.
+    stripped = strip_comments(source)
+    lines = list(zip(source.splitlines(), stripped.splitlines(), strict=True))
 
-    for line_number, raw in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
-        if match := NAMESPACE_RE.match(raw):
+    for line_number, (raw, body) in enumerate(lines, 1):
+        if match := NAMESPACE_RE.match(body):
             scopes.append(("namespace", match.group(1)))
             continue
-        if match := SECTION_RE.match(raw):
+        if match := SECTION_RE.match(body):
             scopes.append(("section", match.group(1)))
             continue
-        if match := END_RE.match(raw):
+        if match := END_RE.match(body):
             name = match.group(1)
             if not scopes:
                 continue
@@ -61,7 +67,7 @@ def authored_declarations(path: Path) -> list[dict[str, str]]:
                         del scopes[index:]
                         break
             continue
-        match = DECL_RE.match(raw)
+        match = DECL_RE.match(body)
         if not match:
             continue
         kind, source_name = match.groups()

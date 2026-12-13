@@ -1,0 +1,20 @@
+id,cita,verificacion,uso,estado
+F1,"Fisher, R. A. (1922). On the mathematical foundations of theoretical statistics. Phil. Trans. R. Soc. Lond. A 222, 309-368",2a_mano,suficiencia y verosimilitud,contexto
+F2,"Fisher, R. A. (1925). Theory of statistical estimation. Proc. Cambridge Philos. Soc. 22, 700-725",2a_mano,origen del termino ancillary,contexto
+F3,"Basu, D. (1955). On statistics independent of a complete sufficient statistic. Sankhya 15, 377-380",2a_mano,teorema de Basu,contexto
+F4,"Basu, D. (1958). On statistics independent of a sufficient statistic. Sankhya 20, 223-226",2a_mano,independencia sin completitud,contexto
+F5,"Basu, D. (1959). The family of ancillary statistics. Sankhya A 21, 247-256 (Def. 4 y Thm. 1 p. 250; Def. 7 p. 251; Thm. 5 p. 252)",2a_mano_via_EF2023,laminalCell y minimal ancillary,fuente_de_definicion
+F6,"Basu, D. (1975). Statistical information and likelihood (con discusion). Sankhya A 37(1), 1-71",2a_mano,contexto historico,contexto
+F7,"Birnbaum, A. (1962). On the foundations of statistical inference. JASA 57(298), 269-306",2a_mano,LP SP CP,fuente_de_definicion
+F8,"Cox, D. R. (1958). Some problems connected with statistical inference. Ann. Math. Statist. 29(2), 357-372",2a_mano,experimento mezcla,contexto
+F9,"Durbin, J. (1970). On Birnbaum's theorem on the relation between sufficiency conditionality and likelihood. JASA 65(329), 395-398",2a_mano,restriccion a funciones de una mss,contexto
+F10,"Evans, M. (2013). What does the proof of Birnbaum's theorem prove? Electron. J. Stat. 7, 2645-2655. doi:10.1214/13-EJS857",2a_mano_pagina_bloqueada,relaciones S C L y no transitividad de C,fuente_de_definicion
+F11,"Evans, M. (2015). Measuring Statistical Evidence Using Relative Belief. CRC Press, Monographs 144",2a_mano,origen del Ejemplo 2 de EF2023,contexto
+F12,"Evans, M.; Frangakis, C. (2023). On resolving problems with conditionality and its implications for characterizing statistical evidence. Sankhya A 85(2), 1103-1126. doi:10.1007/s13171-022-00295-2",PDF_y_WWW,estabilidad minimal laminal A_M S SC,fuente_principal
+F13,"Landers, D. (1974). Minimal sufficient statistics for families of product measures. Ann. Statist. 2(6), 1335-1339. doi:10.1214/aos/1176342887",zbmath_0295.62005_mas_indice_euclid_2026-12-10,antecedente de familias producto independientes; no cubre el producto con parametro compartido de S24/S25,antecedente_acotado_no_declara_novedad
+F14,"Lehmann, E. L.; Scheffe, H. (1950). Completeness similar regions and unbiased estimation I. Sankhya 10, 305-340",2a_mano,criterio de fibras de verosimilitud,fuente_de_definicion
+F15,"Casella, G.; Berger, R. L. (2002). Statistical Inference 2nd ed. Duxbury. Def. 6.2.11 y Thm. 6.2.13",2a_mano,forma de libro del criterio de minimalidad,fuente_de_definicion
+F16,"Stigler, S. M. (2001). Ancillary history. En State of the Art in Statistics and Probability (IMS)",2a_mano,atribucion del termino a Fisher 1925,contexto
+F17,"Lincovil Curivil, J. E. (2019). Representacoes de principios estatisticos usando teoria de conjuntos. Tesis doctoral IME-USP",PDF_local,relaciones debiles S_W y C_W,fuente_del_proyecto
+F18,"Lincovil Curivil, J. E.; Patriota, A. G. (2026). Birnbaum's principles in Venn diagrams: Extended version with Lean verification. arXiv:2609.26776v1",WWW,definiciones de S C SC_red y Apendice A,manuscrito_del_proyecto
+F19,"Evans, M. (2024). The concept of statistical evidence historical roots and current developments. Encyclopedia 4, 1201-1216; arXiv:2406.05843",WWW,S union C no es equivalencia,contexto

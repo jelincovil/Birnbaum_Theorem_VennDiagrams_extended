@@ -5,4 +5,26 @@ step,file,module,purpose
 4,VennDiagrams/S04_StatisticalPrimitives.lean,VennDiagrams.S04_StatisticalPrimitives,finite statistical definitions and constructions
 5,VennDiagrams/S05_SufficiencyConditionality.lean,VennDiagrams.S05_SufficiencyConditionality,sufficiency conditionality Evans closures and reduced-first stable conditionality
 6,VennDiagrams/S06_PaperSignatures.lean,VennDiagrams.S06_PaperSignatures,exact paper-facing signatures and aggregate certificates
-7,VennDiagrams/S07_FinalAxiomAudit.lean,VennDiagrams.S07_FinalAxiomAudit,terminal promoted-declaration axiom audit
+7,VennDiagrams/S07_ReducedStableClosure.lean,VennDiagrams.S07_ReducedStableClosure,reduced stable conditionality equivalence and joint likelihood closure
+8,VennDiagrams/S08_WeakChainCore.lean,VennDiagrams.S08_WeakChainCore,abstract weak conditional chains and appendix A counterexamples
+9,VennDiagrams/S09_WeakRelations.lean,VennDiagrams.S09_WeakRelations,weak sufficiency weak conditionality and weak Birnbaum closure
+10,VennDiagrams/S10_EFAncillary.lean,VennDiagrams.S10_EFAncillary,finite stable strong and minimal ancillaries
+11,VennDiagrams/S11_EFLaminal.lean,VennDiagrams.S11_EFLaminal,maximal minimal ancillary and laminal factorization
+12,VennDiagrams/S12_EFWitness.lean,VennDiagrams.S12_EFWitness,ancillary not stable explicit witness
+13,VennDiagrams/S13_A3Repair.lean,VennDiagrams.S13_A3Repair,repaired transitivity condition for weak hierarchy
+14,VennDiagrams/S14_FairSelectorReach.lean,VennDiagrams.S14_FairSelectorReach,dyadic reachability under fair selector mixtures
+15,VennDiagrams/S15_EFNoReduction.lean,VennDiagrams.S15_EFNoReduction,minimal sufficiency of laminal conditional models
+16,VennDiagrams/S16_EFProp5.lean,VennDiagrams.S16_EFProp5,conditional packed inference bases and Evans–Frangakis Proposition 5
+17,VennDiagrams/S17_ReducedStableStrictness.lean,VennDiagrams.S17_ReducedStableStrictness,likelihood-class cardinality and strict reduced stable conditionality
+18,VennDiagrams/S18_SufficiencyStrictness.lean,VennDiagrams.S18_SufficiencyStrictness,ancillary-cell mass separation between sufficiency and stable conditionality
+19,VennDiagrams/S19_EvidenceAtlas.lean,VennDiagrams.S19_EvidenceAtlas,unified relation atlas strictness and functional evidential presentations
+20,VennDiagrams/S20_FinalAxiomAudit.lean,VennDiagrams.S20_FinalAxiomAudit,terminal promoted-declaration axiom audit
+21,VennDiagrams/S21_ConditionalityIndependence.lean,VennDiagrams.S21_ConditionalityIndependence,independence of small-sample ancillary and central events and induced laminal composition
+22,VennDiagrams/S22_AncillaryStructure.lean,VennDiagrams.S22_AncillaryStructure,minimal ancillary fibres coarsenings lattice operations and sharp Boolean sample size
+23,VennDiagrams/S23_LaminalReduction.lean,VennDiagrams.S23_LaminalReduction,laminal induced reduction sufficient criteria and bidirectional counterexamples
+24,VennDiagrams/S24_ProductCongruence.lean,VennDiagrams.S24_ProductCongruence,sufficiency congruence for strictly positive independent products
+25,VennDiagrams/S25_ProductSCRedFailure.lean,VennDiagrams.S25_ProductSCRedFailure,reduced stable conditionality failure for an explicit independent product
+26,VennDiagrams/S26_SpectralNormalForms.lean,VennDiagrams.S26_SpectralNormalForms,canonical marked-spectrum characterisations of sufficiency and reduced stable conditionality
+27,VennDiagrams/S27_DecisionRisk.lean,VennDiagrams.S27_DecisionRisk,conditional decision risk transport and exact total-risk decomposition
+28,VennDiagrams/S28_ExplorationAtlas.lean,VennDiagrams.S28_ExplorationAtlas,proved product spectral laminal and decision-risk boundaries and open-scope record
+29,VennDiagrams/S29_FinalAxiomAudit.lean,VennDiagrams.S29_FinalAxiomAudit,terminal promoted-declaration axiom audit

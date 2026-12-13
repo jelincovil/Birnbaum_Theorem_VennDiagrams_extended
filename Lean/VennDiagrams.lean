@@ -4,7 +4,29 @@ import VennDiagrams.S03_LikelihoodProcedures
 import VennDiagrams.S04_StatisticalPrimitives
 import VennDiagrams.S05_SufficiencyConditionality
 import VennDiagrams.S06_PaperSignatures
-import VennDiagrams.S07_FinalAxiomAudit
+import VennDiagrams.S07_ReducedStableClosure
+import VennDiagrams.S08_WeakChainCore
+import VennDiagrams.S09_WeakRelations
+import VennDiagrams.S10_EFAncillary
+import VennDiagrams.S11_EFLaminal
+import VennDiagrams.S12_EFWitness
+import VennDiagrams.S13_A3Repair
+import VennDiagrams.S14_FairSelectorReach
+import VennDiagrams.S15_EFNoReduction
+import VennDiagrams.S16_EFProp5
+import VennDiagrams.S17_ReducedStableStrictness
+import VennDiagrams.S18_SufficiencyStrictness
+import VennDiagrams.S19_EvidenceAtlas
+import VennDiagrams.S20_FinalAxiomAudit
+import VennDiagrams.S21_ConditionalityIndependence
+import VennDiagrams.S22_AncillaryStructure
+import VennDiagrams.S23_LaminalReduction
+import VennDiagrams.S24_ProductCongruence
+import VennDiagrams.S25_ProductSCRedFailure
+import VennDiagrams.S26_SpectralNormalForms
+import VennDiagrams.S27_DecisionRisk
+import VennDiagrams.S28_ExplorationAtlas
+import VennDiagrams.S29_FinalAxiomAudit
 
 /-!
 # Birnbaum's principles in Venn diagrams

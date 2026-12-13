@@ -93,7 +93,11 @@ python3 scripts/check_lean_declaration_catalogue.py
 
 printf '[8/9] Exact promoted-declaration axiom audit\n'
 : > "$AXIOM_AUDIT_LOG"
-lake env lean Lean/VennDiagrams/S07_FinalAxiomAudit.lean 2>&1 | tee "$AXIOM_AUDIT_LOG"
+TERMINAL_AUDIT_MODULE="$(
+  python3 -c 'import csv; rows=csv.DictReader(open("NUMBERED_MODULE_ORDER.csv", encoding="utf-8")); print("Lean/" + list(rows)[-1]["file"])'
+)"
+printf 'TERMINAL_AUDIT_MODULE=%s\n' "$TERMINAL_AUDIT_MODULE"
+lake env lean "$TERMINAL_AUDIT_MODULE" 2>&1 | tee "$AXIOM_AUDIT_LOG"
 python3 scripts/check_axiom_whitelist.py "$AXIOM_AUDIT_LOG" AXIOM_WHITELIST.csv
 
 printf '[9/9] Compiled assertion records and exact signatures\n'

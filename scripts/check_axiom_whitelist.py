@@ -4,9 +4,11 @@
 Expected AXIOM_WHITELIST.csv schema:
     declaration,native_evaluation_axiom
 
-The second column must be blank. The declaration set must agree exactly with
-the union of signature/support declarations in PAPER_SIGNATURE_INDEX.csv and
-with S07_FinalAxiomAudit.lean.
+The second column must be blank.  Every declaration from
+PAPER_SIGNATURE_INDEX.csv must be promoted.  The terminal audit may additionally
+name the thesis/Evans–Frangakis integration results; the whitelist, terminal
+source and compiled reports must agree exactly with the final module in
+NUMBERED_MODULE_ORDER.csv.
 """
 
 from __future__ import annotations
@@ -26,7 +28,10 @@ SIGNATURE_COLUMNS = [
     "library_declarations",
 ]
 WHITELIST_COLUMNS = ["declaration", "native_evaluation_axiom"]
-TERMINAL = Path("Lean/VennDiagrams/S07_FinalAxiomAudit.lean")
+with (Path(__file__).resolve().parents[1] / "NUMBERED_MODULE_ORDER.csv").open(
+    encoding="utf-8", newline=""
+) as _numbered_order:
+    TERMINAL = Path("Lean") / list(csv.DictReader(_numbered_order))[-1]["file"]
 
 
 def fail(message: str) -> None:
@@ -67,7 +72,7 @@ def strip_comments(source: str) -> str:
 
 def parse_reports(output: str) -> dict[str, set[str]]:
     pattern = re.compile(
-        r"'([^']+)'\s+(?:depends on axioms:\s*\[([^\]]*)\]"
+        r"'([^\n]+?)'\s+(?:depends on axioms:\s*\[([^\]]*)\]"
         r"|does not depend on any axioms)",
         flags=re.DOTALL,
     )
@@ -174,8 +179,14 @@ def main() -> None:
     reports = parse_reports(args.output.read_text(encoding="utf-8"))
     report_names = set(reports)
 
+    # The paper's original promoted declarations remain mandatory.  The
+    # integrated thesis/Evans--Frangakis modules add further declarations to
+    # the same audit; they are not retroactively added to PAPER_SIGNATURE_INDEX.
+    missing_paper = sorted(paper_inventory - reference)
+    if missing_paper:
+        fail(f"paper signature/support declarations not promoted: {missing_paper}")
+
     inventories = [
-        ("paper signature/support declarations", paper_inventory),
         ("terminal audit", terminal),
         ("compiled reports", report_names),
     ]
